@@ -6,7 +6,6 @@ url: "https://github.com/DanEng1982/tuya-rtsp-bridge"
 arch:
   - amd64
   - aarch64
-  - armv7
 init: false
 startup: application
 boot: auto
@@ -18,7 +17,7 @@ ports_description:
   8787/tcp: Web UI / API (Create QR, camera list)
   8554/tcp: RTSP for NVR clients
 map:
-  - addon_config:rw
+  - app_config:rw
   - data:rw
 options: {}
 schema: {}
